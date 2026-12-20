@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+:root {
+  --paper: #f7f7f5;
+  --ink: #080808;
+  --ash: #737370;
+  --rule: rgba(8, 8, 8, 0.14);
+}
+
+@layer base {
+  html {
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+}
+
+/* Subtle editorial print grain */
+.magazine-grain {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.16) 0.55px, transparent 0.55px);
+  background-size: 3px 3px;
+}
+
+.magazine-grain-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 0.55px, transparent 0.55px);
+  background-size: 3px 3px;
+}
+
+/* Infinite editorial marquee animations */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 36s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 42s linear infinite;
+}
+
+.animate-marquee-fast {
+  animation: marquee-left 22s linear infinite;
+}
+
+.marquee-pause:hover .animate-marquee-left,
+.marquee-pause:hover .animate-marquee-right,
+.marquee-pause:hover .animate-marquee-fast {
+  animation-play-state: paused;
+}
+
+/* Magazine editorial vertical writing */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Crisp full-color editorial photography treatment */
+.editorial-plate {
+  filter: contrast(1.05) saturate(1.12);
+}
+
+/* Editorial display stroke */
+.text-outline-white {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #f7f7f5;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #f7f7f5;
+}

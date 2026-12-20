@@ -1,0 +1,23 @@
+# Dependencies & build caches
+node_modules/
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/api/vendor/
+
+# Local secrets & environment files
+.env
+.env.local
+apps/api/.env
+apps/web/.env.local
+
+# Logs & temporary exports
+apps/api/storage/logs/*.log
+apps/api/storage/framework/cache/*
+apps/api/storage/framework/sessions/*
+apps/api/storage/framework/views/*
+apps/api/storage/app/private/payment-proofs/*
+apps/api/database/*.sqlite
+exports/
+.DS_Store
+Thumbs.db

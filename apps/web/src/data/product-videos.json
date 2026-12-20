@@ -1,0 +1,912 @@
+{
+  "scuf-reflex-pro-ps5": {
+    "videoUrl": "/assets/videos/products/scuf-reflex-pro-ps5.mp4",
+    "sourceTitle": "SCUF Reflex Pro \u2013 PS5 Controller \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "dualsense-edge-replacement-stick-module": {
+    "videoUrl": "/assets/videos/products/dualsense-edge-replacement-stick-module.mp4",
+    "sourceTitle": "DualSense Edge \u2013 Replacing Stick Modules",
+    "sourceUrl": "https://www.youtube.com/watch?v=3EB53KTQzHc"
+  },
+  "scuf-reflex-fps-ps5": {
+    "videoUrl": "/assets/videos/products/scuf-reflex-fps-ps5.mp4",
+    "sourceTitle": "SCUF Reflex FPS \u2013 PS5 Controller \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "dualsense-edge-wireless-controller-midnight-black": {
+    "videoUrl": "/assets/videos/products/dualsense-edge-wireless-controller-midnight-black.mp4",
+    "sourceTitle": "DualSense Edge - Features Trailer | PS5",
+    "sourceUrl": "https://www.youtube.com/watch?v=UvmmWeov68s"
+  },
+  "scuf-envision-pro-pc-wireless": {
+    "videoUrl": "/assets/videos/products/scuf-envision-pro-pc-wireless.mp4",
+    "sourceTitle": "Introducing the SCUF Envision",
+    "sourceUrl": "https://www.youtube.com/watch?v=cZuSzXX2DC8"
+  },
+  "xbox-elite-wireless-controller-series-2-core-white": {
+    "videoUrl": "/assets/videos/products/xbox-elite-wireless-controller-series-2-core-white.mp4",
+    "sourceTitle": "Xbox Elite Wireless Controller Series 2 - E3 2019 - Announce Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=SYVw0KqQiOI"
+  },
+  "logitech-g29-driving-force-ps5-pc": {
+    "videoUrl": "/assets/videos/products/logitech-g29-driving-force-ps5-pc.mp4",
+    "sourceTitle": "Logitech G29 Driving Force\u2122 the definitive sim racing wheel",
+    "sourceUrl": "https://www.youtube.com/watch?v=oWEVSHda1m4"
+  },
+  "logitech-g920-driving-force-xbox-pc": {
+    "videoUrl": "/assets/videos/products/logitech-g920-driving-force-xbox-pc.mp4",
+    "sourceTitle": "Logitech G920 Driving Force Racing Wheel (Xbox/PC) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "logitech-driving-force-shifter": {
+    "videoUrl": "/assets/videos/products/logitech-driving-force-shifter.mp4",
+    "sourceTitle": "Logitech Driving Force Shifter \u2013 6-Speed Add-On \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "logitech-g923-trueforce-ps5-pc": {
+    "videoUrl": "/assets/videos/products/logitech-g923-trueforce-ps5-pc.mp4",
+    "sourceTitle": "Logitech G923 TRUEFORCE Racing Wheel (PlayStation/PC) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "logitech-g923-trueforce-xbox-pc": {
+    "videoUrl": "/assets/videos/products/logitech-g923-trueforce-xbox-pc.mp4",
+    "sourceTitle": "G923 Racing Wheel and Pedals: Keep Playing",
+    "sourceUrl": "https://www.youtube.com/watch?v=jig6uShQkgk"
+  },
+  "moza-r5-bundle-direct-drive-pc": {
+    "videoUrl": "/assets/videos/products/moza-r5-bundle-direct-drive-pc.mp4",
+    "sourceTitle": "Meet the new MOZA R5 Pro Racing Simulator",
+    "sourceUrl": "https://www.youtube.com/watch?v=KWPuqJ-f8xw"
+  },
+  "astro-a50-x-lightspeed-black": {
+    "videoUrl": "/assets/videos/products/astro-a50-x-lightspeed-black.mp4",
+    "sourceTitle": "Inside Look | Astro A50 X | Made to Play",
+    "sourceUrl": "https://www.youtube.com/watch?v=SGCa6qIA4-g"
+  },
+  "moza-r3-bundle-xbox-pc": {
+    "videoUrl": "/assets/videos/products/moza-r3-bundle-xbox-pc.mp4",
+    "sourceTitle": "MOZA R3 Racing Wheel and Pedals for PC",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZuKeJRa9wNc"
+  },
+  "astro-a50-x-lightspeed-white": {
+    "videoUrl": "/assets/videos/products/astro-a50-x-lightspeed-white.mp4",
+    "sourceTitle": "Astro A50 X LIGHTSPEED Wireless Headset \u2013 White \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "astro-a50-gen-5-wireless": {
+    "videoUrl": "/assets/videos/products/astro-a50-gen-5-wireless.mp4",
+    "sourceTitle": "Astro A50 Gen 5 Wireless Headset + Base Station \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "beyerdynamic-dt-990-pro-open-back": {
+    "videoUrl": "/assets/videos/products/beyerdynamic-dt-990-pro-open-back.mp4",
+    "sourceTitle": "beyerdynamic | DT 990 PRO X - Features",
+    "sourceUrl": "https://www.youtube.com/watch?v=sJM52z5j-IA"
+  },
+  "hyperx-cloud-iii-wireless": {
+    "videoUrl": "/assets/videos/products/hyperx-cloud-iii-wireless.mp4",
+    "sourceTitle": "Introducing: Cloud III S Wireless",
+    "sourceUrl": "https://www.youtube.com/watch?v=L_3Az37qKH0"
+  },
+  "asus-rog-azoth-wireless-mechanical": {
+    "videoUrl": "/assets/videos/products/asus-rog-azoth-wireless-mechanical.mp4",
+    "sourceTitle": "ROG Azoth | Transcend the Limits | ROG",
+    "sourceUrl": "https://www.youtube.com/watch?v=p1LB_ZxzW6k"
+  },
+  "steelseries-apex-pro-tkl-2023-wireless": {
+    "videoUrl": "/assets/videos/products/steelseries-apex-pro-tkl-2023-wireless.mp4",
+    "sourceTitle": "The New SteelSeries Apex Pro Gen 3",
+    "sourceUrl": "https://www.youtube.com/watch?v=MfjUpteMEHc"
+  },
+  "wooting-60he-plus-rapid-trigger": {
+    "videoUrl": "/assets/videos/products/wooting-60he-plus-rapid-trigger.mp4",
+    "sourceTitle": "Wooting 60HE+ \u2013 Rapid Trigger 60% Keyboard \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "logitech-g-pro-x-superlight-2-wireless": {
+    "videoUrl": "/assets/videos/products/logitech-g-pro-x-superlight-2-wireless.mp4",
+    "sourceTitle": "PRO X Superlight 2 | ZERO OPPOSITION | Logitech G",
+    "sourceUrl": "https://www.youtube.com/watch?v=H1G0T1lUhdI"
+  },
+  "corsair-k70-max-rgb-gaming-keyboard": {
+    "videoUrl": "/assets/videos/products/corsair-k70-max-rgb-gaming-keyboard.mp4",
+    "sourceTitle": "CORSAIR K70 RGB MK.2 MECHANICAL GAMING KEYBOARD - PICK YOUR SWITCH, TAKE ON THE WORLD",
+    "sourceUrl": "https://www.youtube.com/watch?v=-vRMmbKT1lo"
+  },
+  "razer-deathadder-v3-pro-wireless": {
+    "videoUrl": "/assets/videos/products/razer-deathadder-v3-pro-wireless.mp4",
+    "sourceTitle": "Razer DeathAdder V3 Pro | For The Pro",
+    "sourceUrl": "https://www.youtube.com/watch?v=g45GZu6he10"
+  },
+  "finalmouse-ultralightx-magnesium": {
+    "videoUrl": "/assets/videos/products/finalmouse-ultralightx-magnesium.mp4",
+    "sourceTitle": "Finalmouse UltralightX \u2013 Magnesium Shell Gaming Mouse \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "secretlab-titan-evo-gaming-chair": {
+    "videoUrl": "/assets/videos/products/secretlab-titan-evo-gaming-chair.mp4",
+    "sourceTitle": "The all-new Secretlab TITAN Evo | Comfort, evolved",
+    "sourceUrl": "https://www.youtube.com/watch?v=TgNibIMRDXI"
+  },
+  "andaseat-kaiser-3-xl-gaming-chair": {
+    "videoUrl": "/assets/videos/products/andaseat-kaiser-3-xl-gaming-chair.mp4",
+    "sourceTitle": "AndaSeat Kaiser 3 XL Premium Gaming Chair \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "corsair-t3-rush-gaming-chair": {
+    "videoUrl": "/assets/videos/products/corsair-t3-rush-gaming-chair.mp4",
+    "sourceTitle": "Corsair T3 Rush Gaming Chair \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "next-level-racing-f-gt-lite-cockpit": {
+    "videoUrl": "/assets/videos/products/next-level-racing-f-gt-lite-cockpit.mp4",
+    "sourceTitle": "Introducing the Next Level Racing GTLite Pro Foldable Simulator",
+    "sourceUrl": "https://www.youtube.com/watch?v=9JG-somnccc"
+  },
+  "playseat-challenge-x-foldable-sim-seat": {
+    "videoUrl": "/assets/videos/products/playseat-challenge-x-foldable-sim-seat.mp4",
+    "sourceTitle": "Playseat\u00ae Challenge",
+    "sourceUrl": "https://www.youtube.com/watch?v=Aw1amyOu4q8"
+  },
+  "next-level-racing-f-gt-cockpit": {
+    "videoUrl": "/assets/videos/products/next-level-racing-f-gt-cockpit.mp4",
+    "sourceTitle": "Introducing the Next Level Racing F-GT Elite 160 Scuderia Ferrari Edition Cockpit",
+    "sourceUrl": "https://www.youtube.com/watch?v=LZWPp3BtKzQ"
+  },
+  "playstation-vr2-psvr2": {
+    "videoUrl": "/assets/videos/products/playstation-vr2-psvr2.mp4",
+    "sourceTitle": "Feel a New Real | PS VR2",
+    "sourceUrl": "https://www.youtube.com/watch?v=u5L9Mvh7tAk"
+  },
+  "valve-index-vr-full-kit": {
+    "videoUrl": "/assets/videos/products/valve-index-vr-full-kit.mp4",
+    "sourceTitle": "Valve Index VR Full Kit (PCVR) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "elgato-game-capture-neo": {
+    "videoUrl": "/assets/videos/products/elgato-game-capture-neo.mp4",
+    "sourceTitle": "Meet Neo. Great tech made easy.",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZN0cibob4PY"
+  },
+  "elgato-game-capture-4k-s": {
+    "videoUrl": "/assets/videos/products/elgato-game-capture-4k-s.mp4",
+    "sourceTitle": "What is Elgato Game Capture 4K S? - Cinematic 4K60 capture for PS5, Switch 2, Xbox",
+    "sourceUrl": "https://www.youtube.com/watch?v=ms5qhDKUhaM"
+  },
+  "elgato-wave-3-usb-condenser-mic": {
+    "videoUrl": "/assets/videos/products/elgato-wave-3-usb-condenser-mic.mp4",
+    "sourceTitle": "Elgato Wave:3 USB Condenser Microphone \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "elgato-stream-deck-mk2": {
+    "videoUrl": "/assets/videos/products/elgato-stream-deck-mk2.mp4",
+    "sourceTitle": "Elgato Stream Deck MK.2 Product Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=mYlyny_HkLE"
+  },
+  "shure-mv7-plus-usb-xlr-mic": {
+    "videoUrl": "/assets/videos/products/shure-mv7-plus-usb-xlr-mic.mp4",
+    "sourceTitle": "Shure MV7+ Podcast Microphone \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "elgato-key-light-wifi-led": {
+    "videoUrl": "/assets/videos/products/elgato-key-light-wifi-led.mp4",
+    "sourceTitle": "Elgato Key Light Air Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=aGww_foP3FA"
+  },
+  "elgato-wave-xlr-audio-interface": {
+    "videoUrl": "/assets/videos/products/elgato-wave-xlr-audio-interface.mp4",
+    "sourceTitle": "What is Elgato Wave XLR? Introduction and Overview",
+    "sourceUrl": "https://www.youtube.com/watch?v=PaeNAyczWfE"
+  },
+  "corsair-mechanical-gaming-keyboard": {
+    "videoUrl": "/assets/videos/products/corsair-mechanical-gaming-keyboard.mp4",
+    "sourceTitle": "Meet K100 AIR - Play, Create, Live Elevated",
+    "sourceUrl": "https://www.youtube.com/watch?v=Ch8LcrXUHDI"
+  },
+  "tc-helicon-goxlr-broadcast-mixer": {
+    "videoUrl": "/assets/videos/products/tc-helicon-goxlr-broadcast-mixer.mp4",
+    "sourceTitle": "TC Helicon GoXLR Broadcast Mixer \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "corsair-wireless-gaming-headset": {
+    "videoUrl": "/assets/videos/products/corsair-wireless-gaming-headset.mp4",
+    "sourceTitle": "Corsair HS80 / Virtuoso Wireless Gaming Headset \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "corsair-ergonomic-gaming-chair": {
+    "videoUrl": "/assets/videos/products/corsair-ergonomic-gaming-chair.mp4",
+    "sourceTitle": "Corsair TC100 / T3 Rush Ergonomic Gaming Chair \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-pc-entry-level-budget-tower": {
+    "videoUrl": "/assets/videos/products/gaming-pc-entry-level-budget-tower.mp4",
+    "sourceTitle": "AMD Radeon\u2122 RX 7600 | Game. Stream. Advance.",
+    "sourceUrl": "https://www.youtube.com/watch?v=aRlRtY_hXog"
+  },
+  "gaming-pc-mid-range-tower": {
+    "videoUrl": "/assets/videos/products/gaming-pc-mid-range-tower.mp4",
+    "sourceTitle": "AMD Radeon\u2122 RX 7800 XT and RX 7700 XT | Game. Stream. Advance.",
+    "sourceUrl": "https://www.youtube.com/watch?v=IUITZVqaXew"
+  },
+  "gaming-pc-high-end-enthusiast-tower": {
+    "videoUrl": "/assets/videos/products/gaming-pc-high-end-enthusiast-tower.mp4",
+    "sourceTitle": "High-End / Enthusiast 4K Tower (RTX 4080 Super / RTX 4090 / 5090) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-pc-small-form-factor-mini": {
+    "videoUrl": "/assets/videos/products/gaming-pc-small-form-factor-mini.mp4",
+    "sourceTitle": "Small Form Factor (SFF) / Mini Gaming PC \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-laptop-mid-range-performance": {
+    "videoUrl": "/assets/videos/products/gaming-laptop-mid-range-performance.mp4",
+    "sourceTitle": "Mid-Range Performance Laptop (ASUS ROG Strix G16 / Lenovo Legion 5 / Predator) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-laptop-thin-light-ultraportable": {
+    "videoUrl": "/assets/videos/products/gaming-laptop-thin-light-ultraportable.mp4",
+    "sourceTitle": "Thin & Light / Ultraportable (ASUS ROG Zephyrus G14/G16 / Razer Blade) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ps5-digital-edition-slim-1tb": {
+    "videoUrl": "/assets/videos/products/ps5-digital-edition-slim-1tb.mp4",
+    "sourceTitle": "PlayStation 5 - Same Immersive Power. New Slimmer Size.",
+    "sourceUrl": "https://www.youtube.com/watch?v=1BU4VXofbQk"
+  },
+  "ps5-standard-disc-edition-slim-1tb": {
+    "videoUrl": "/assets/videos/products/ps5-standard-disc-edition-slim-1tb.mp4",
+    "sourceTitle": "PlayStation 5 - Same Immersive Power. New Slimmer Size.",
+    "sourceUrl": "https://www.youtube.com/watch?v=1BU4VXofbQk"
+  },
+  "gaming-laptop-entry-level-budget": {
+    "videoUrl": "/assets/videos/products/gaming-laptop-entry-level-budget.mp4",
+    "sourceTitle": "Entry-Level / Budget Gaming Laptop (Acer Nitro / HP Victus / Lenovo LOQ) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-laptop-18-inch-desktop-replacement": {
+    "videoUrl": "/assets/videos/products/gaming-laptop-18-inch-desktop-replacement.mp4",
+    "sourceTitle": "Desktop Replacement 18-inch Heavyweight (Alienware m18 / MSI Titan 18 HX) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ps5-bundle-edition-console-game": {
+    "videoUrl": "/assets/videos/products/ps5-bundle-edition-console-game.mp4",
+    "sourceTitle": "DualSense Edge - Features Trailer | PS5",
+    "sourceUrl": "https://www.youtube.com/watch?v=UvmmWeov68s"
+  },
+  "ps5-pro-base-console-2tb": {
+    "videoUrl": "/assets/videos/products/ps5-pro-base-console-2tb.mp4",
+    "sourceTitle": "PlayStation 5 Pro Base Console (2TB SSD, Digital Only) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-series-s-512gb-robot-white": {
+    "videoUrl": "/assets/videos/products/xbox-series-s-512gb-robot-white.mp4",
+    "sourceTitle": "Xbox Series S - World Premiere Reveal Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=KHLfCFMKxPg"
+  },
+  "xbox-series-x-standard-carbon-black-1tb": {
+    "videoUrl": "/assets/videos/products/xbox-series-x-standard-carbon-black-1tb.mp4",
+    "sourceTitle": "Xbox Series X Standard (Carbon Black, 1TB SSD + Disc Drive) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-series-x-special-edition-2tb-galaxy-black": {
+    "videoUrl": "/assets/videos/products/xbox-series-x-special-edition-2tb-galaxy-black.mp4",
+    "sourceTitle": "Xbox Series X Special Edition (2TB Galaxy Black, Disc Drive) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-series-x-digital-edition-robot-white": {
+    "videoUrl": "/assets/videos/products/xbox-series-x-digital-edition-robot-white.mp4",
+    "sourceTitle": "Xbox Series X Digital Edition (Robot White, 1TB SSD) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-series-s-1tb-digital": {
+    "videoUrl": "/assets/videos/products/xbox-series-s-1tb-digital.mp4",
+    "sourceTitle": "Xbox Series S Carbon Black 1TB SSD  - World Premier Announce Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=dinozRSn7Hg"
+  },
+  "steam-deck-oled-1tb-etched-glass": {
+    "videoUrl": "/assets/videos/products/steam-deck-oled-1tb-etched-glass.mp4",
+    "sourceTitle": "Steam Deck OLED (1TB \u2014 Anti-Glare Etched Glass + Carrying Case) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nintendo-switch-2-standard-console": {
+    "videoUrl": "/assets/videos/products/nintendo-switch-2-standard-console.mp4",
+    "sourceTitle": "Nintendo Switch 2 \u2013 Overview Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=9flte56erE8"
+  },
+  "gaming-monitor-1080p-high-refresh": {
+    "videoUrl": "/assets/videos/products/gaming-monitor-1080p-high-refresh.mp4",
+    "sourceTitle": "1080p High Refresh Rate Monitor (144Hz\u2013240Hz IPS/VA) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "steam-deck-oled-1tb-limited-edition": {
+    "videoUrl": "/assets/videos/products/steam-deck-oled-1tb-limited-edition.mp4",
+    "sourceTitle": "Steam Deck OLED Limited Edition (1TB Translucent Shell) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-monitor-34-inch-curved-ultrawide": {
+    "videoUrl": "/assets/videos/products/gaming-monitor-34-inch-curved-ultrawide.mp4",
+    "sourceTitle": "GIGABYTE G34WQC Ultra-wide Gaming Monitor | Official Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=pukL8WF3GJo"
+  },
+  "budget-entry-1440p-oled-gaming-monitor": {
+    "videoUrl": "/assets/videos/products/budget-entry-1440p-oled-gaming-monitor.mp4",
+    "sourceTitle": "Budget / Entry OLED Gaming Monitor (1440p OLED) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-monitor-esports-360hz-540hz": {
+    "videoUrl": "/assets/videos/products/gaming-monitor-esports-360hz-540hz.mp4",
+    "sourceTitle": "Esports Ultra-High Refresh Rate Monitor (360Hz\u2013540Hz) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "32-inch-dual-mode-woled-gaming-monitor": {
+    "videoUrl": "/assets/videos/products/32-inch-dual-mode-woled-gaming-monitor.mp4",
+    "sourceTitle": "32-inch Dual-Mode WOLED Monitor (4K 240Hz / 1080p 480Hz \u2014 LG UltraGear) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-tv-budget-4k-120hz-qled": {
+    "videoUrl": "/assets/videos/products/gaming-tv-budget-4k-120hz-qled.mp4",
+    "sourceTitle": "Budget 4K 120Hz QLED Gaming TV (Hisense U7/U8 / TCL QM7/QM8 \u2014 55\"\u201365\") \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-tv-mid-range-oled-lg-b4": {
+    "videoUrl": "/assets/videos/products/gaming-tv-mid-range-oled-lg-b4.mp4",
+    "sourceTitle": "Mid-Range OLED Gaming TV (LG B4 / Samsung S85D \u2014 48\"\u201365\") \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gaming-tv-flagship-4k-144hz-oled-lg-c4": {
+    "videoUrl": "/assets/videos/products/gaming-tv-flagship-4k-144hz-oled-lg-c4.mp4",
+    "sourceTitle": "Flagship 4K 144Hz OLED Gaming TV (LG C4 / G4 / Samsung S90D \u2014 42\"\u201377\") \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gpu-budget-1080p-rtx-4060": {
+    "videoUrl": "/assets/videos/products/gpu-budget-1080p-rtx-4060.mp4",
+    "sourceTitle": "Budget / 1080p Graphics Card (RTX 4060 / RX 7600 / Intel Arc B580) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gpu-high-end-4k-rtx-4080-super": {
+    "videoUrl": "/assets/videos/products/gpu-high-end-4k-rtx-4080-super.mp4",
+    "sourceTitle": "High-End / 4K Graphics Card (RTX 4080 Super / RTX 5080 / RX 7900 XTX) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gpu-mid-range-1440p-rtx-5070": {
+    "videoUrl": "/assets/videos/products/gpu-mid-range-1440p-rtx-5070.mp4",
+    "sourceTitle": "Mid-Range / 1440p Graphics Card (RTX 4070 / RTX 5070 / RX 7800 XT) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ssd-pcie-gen4-nvme-heatsink-990-pro": {
+    "videoUrl": "/assets/videos/products/ssd-pcie-gen4-nvme-heatsink-990-pro.mp4",
+    "sourceTitle": "PCIe Gen 4 NVMe M.2 SSD w/ Heatsink (1TB\u20134TB \u2014 Samsung 990 Pro / WD_Black SN850X) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ssd-pcie-gen5-nvme-crucial-t705": {
+    "videoUrl": "/assets/videos/products/ssd-pcie-gen5-nvme-crucial-t705.mp4",
+    "sourceTitle": "SSD 9100 PRO Series: Performance ready for a new era | Samsung",
+    "sourceUrl": "https://www.youtube.com/watch?v=tL5BlYzCet0"
+  },
+  "nas-2-bay-diskless-synology-ds224": {
+    "videoUrl": "/assets/videos/products/nas-2-bay-diskless-synology-ds224.mp4",
+    "sourceTitle": "2-Bay Diskless NAS (Synology DS224+ / Ugreen NASync DXP2800) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nas-4-bay-performance-synology-ds923": {
+    "videoUrl": "/assets/videos/products/nas-4-bay-performance-synology-ds923.mp4",
+    "sourceTitle": "4-Bay Performance NAS (Synology DS923+ / QNAP TS-464) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nas-all-flash-nvme-asustor-flashstor": {
+    "videoUrl": "/assets/videos/products/nas-all-flash-nvme-asustor-flashstor.mp4",
+    "sourceTitle": "All-Flash NVMe NAS (Asustor Flashstor 6 / Ugreen DXP480T Plus) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nas-drive-addon-wd-red-plus-ironwolf": {
+    "videoUrl": "/assets/videos/products/nas-drive-addon-wd-red-plus-ironwolf.mp4",
+    "sourceTitle": "NAS-Rated Hard Drive Add-on (WD Red Plus / Seagate IronWolf, 4TB\u201316TB) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gta-online-full-endgame-estate-setup": {
+    "videoUrl": "/assets/videos/products/gta-online-full-endgame-estate-setup.mp4",
+    "sourceTitle": "GTA Online: Full Endgame Estate Setup \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gta-online-high-level-account": {
+    "videoUrl": "/assets/videos/products/gta-online-high-level-account.mp4",
+    "sourceTitle": "Grand Theft Auto VI - Features Trailer | PS5 Games",
+    "sourceUrl": "https://www.youtube.com/watch?v=8L0CzL2V72c"
+  },
+  "fortnite-collab-shop-takeover-bundle": {
+    "videoUrl": "/assets/videos/products/fortnite-collab-shop-takeover-bundle.mp4",
+    "sourceTitle": "Fortnite - Official Override Battle Pass Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=HYtD-PH6NXI"
+  },
+  "fivem-premium-gta-rp-character-packages": {
+    "videoUrl": "/assets/videos/products/fivem-premium-gta-rp-character-packages.mp4",
+    "sourceTitle": "GTA 6 (Grand Theft Auto VI) - Official Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=eOrb93UZfPU"
+  },
+  "mmorpg-high-level-accounts": {
+    "videoUrl": "/assets/videos/products/mmorpg-high-level-accounts.mp4",
+    "sourceTitle": "Ananta - Gameplay Trailer | PS5 Games",
+    "sourceUrl": "https://www.youtube.com/watch?v=p5qLy5r5fY8"
+  },
+  "fortnite-cosmetic-account-collections": {
+    "videoUrl": "/assets/videos/products/fortnite-cosmetic-account-collections.mp4",
+    "sourceTitle": "Fortnite - Official Scott Pilgrim Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=goRXfBdEbAc"
+  },
+  "minecraft-premium-account-collections": {
+    "videoUrl": "/assets/videos/products/minecraft-premium-account-collections.mp4",
+    "sourceTitle": "Premium Minecraft account-related collections \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "aaa-ultimate-edition-digital": {
+    "videoUrl": "/assets/videos/products/aaa-ultimate-edition-digital.mp4",
+    "sourceTitle": "Injustice 3 - Official Reveal Trailer | The Game Awards 2026",
+    "sourceUrl": "https://www.youtube.com/watch?v=upEs-kMkWqA"
+  },
+  "season-pass-bundles-digital": {
+    "videoUrl": "/assets/videos/products/season-pass-bundles-digital.mp4",
+    "sourceTitle": "Fortnite INFINITE: Battle Pass Trailer (Full Showcase)",
+    "sourceUrl": "https://www.youtube.com/watch?v=3_n0DCO6n6U"
+  },
+  "the-sims-4-expansion-collections": {
+    "videoUrl": "/assets/videos/products/the-sims-4-expansion-collections.mp4",
+    "sourceTitle": "First Look: The Sims 4 Official Gameplay Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=WjPPjU8OARg"
+  },
+  "destiny-2-expansion-bundles": {
+    "videoUrl": "/assets/videos/products/destiny-2-expansion-bundles.mp4",
+    "sourceTitle": "Destiny 2: The Collection Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=qI-fxJM8rSM"
+  },
+  "train-simulator-premium-dlc-collections": {
+    "videoUrl": "/assets/videos/products/train-simulator-premium-dlc-collections.mp4",
+    "sourceTitle": "Premium DLC collections \u2014 Train Simulator \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "msfs-aircraft-scenery-collections": {
+    "videoUrl": "/assets/videos/products/msfs-aircraft-scenery-collections.mp4",
+    "sourceTitle": "World Update 21: Australia Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=GqcqtdpavV0"
+  },
+  "playstation-plus-extra": {
+    "videoUrl": "/assets/videos/products/playstation-plus-extra.mp4",
+    "sourceTitle": "PlayStation Plus Extra \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "playstation-plus-premium": {
+    "videoUrl": "/assets/videos/products/playstation-plus-premium.mp4",
+    "sourceTitle": "PlayStation Plus - Official Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=LEv48mSDAvo"
+  },
+  "assetto-corsa-car-track-collections": {
+    "videoUrl": "/assets/videos/products/assetto-corsa-car-track-collections.mp4",
+    "sourceTitle": "Car and track collections \u2014 Assetto Corsa \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "unity-poly-pro-universe": {
+    "videoUrl": "/assets/videos/products/unity-poly-pro-universe.mp4",
+    "sourceTitle": "Poly Pro Universe asset collection \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "unity-fantastic-city-generator": {
+    "videoUrl": "/assets/videos/products/unity-fantastic-city-generator.mp4",
+    "sourceTitle": "Fantastic City Generator - DrawCalls",
+    "sourceUrl": "https://www.youtube.com/watch?v=R_enOrn6Nyc"
+  },
+  "unity-polygon-fantasy-kingdom-pack": {
+    "videoUrl": "/assets/videos/products/unity-polygon-fantasy-kingdom-pack.mp4",
+    "sourceTitle": "Polygon Fantasy Kingdom Pack - (Trailer) 3D Low Poly Art for Games by #SyntyStudios",
+    "sourceUrl": "https://www.youtube.com/watch?v=Y3127q0GBRs"
+  },
+  "unity-japanese-city-3d-environment": {
+    "videoUrl": "/assets/videos/products/unity-japanese-city-3d-environment.mp4",
+    "sourceTitle": "Japanese City 3D environment \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "custom-game-and-roblox-map-commissions": {
+    "videoUrl": "/assets/videos/products/custom-game-and-roblox-map-commissions.mp4",
+    "sourceTitle": "Roblox custom map commissions / Custom game map creation \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "cs2-premium-weapon-inventory": {
+    "videoUrl": "/assets/videos/products/cs2-premium-weapon-inventory.mp4",
+    "sourceTitle": "Premium CS2 weapon inventory \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "realistic-weapon-model-collections": {
+    "videoUrl": "/assets/videos/products/realistic-weapon-model-collections.mp4",
+    "sourceTitle": "Realistic weapon model collections \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "motion-capture-animation-libraries": {
+    "videoUrl": "/assets/videos/products/motion-capture-animation-libraries.mp4",
+    "sourceTitle": "Free Animation Library V2.0 Showcase || UE5 || FAB",
+    "sourceUrl": "https://www.youtube.com/watch?v=0M2tVJczt74"
+  },
+  "custom-multiplayer-backend-development": {
+    "videoUrl": "/assets/videos/products/custom-multiplayer-backend-development.mp4",
+    "sourceTitle": "Custom multiplayer backend development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "game-database-development": {
+    "videoUrl": "/assets/videos/products/game-database-development.mp4",
+    "sourceTitle": "Game database development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "esports-team-management": {
+    "videoUrl": "/assets/videos/products/esports-team-management.mp4",
+    "sourceTitle": "Esports team management \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "custom-gaming-website-development": {
+    "videoUrl": "/assets/videos/products/custom-gaming-website-development.mp4",
+    "sourceTitle": "Custom gaming website development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "professional-game-testing": {
+    "videoUrl": "/assets/videos/products/professional-game-testing.mp4",
+    "sourceTitle": "Professional game testing \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "game-modification-development": {
+    "videoUrl": "/assets/videos/products/game-modification-development.mp4",
+    "sourceTitle": "Game modification development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-elite-wireless-controller-series-2-full": {
+    "videoUrl": "/assets/videos/products/xbox-elite-wireless-controller-series-2-full.mp4",
+    "sourceTitle": "Xbox Elite Wireless Controller Series 2 - E3 2019 - Announce Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=SYVw0KqQiOI"
+  },
+  "steelseries-arctis-nova-pro-wireless": {
+    "videoUrl": "/assets/videos/products/steelseries-arctis-nova-pro-wireless.mp4",
+    "sourceTitle": "SteelSeries Arctis Nova Pro Wireless Gaming Headset \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "scuf-instinct-pro-xbox-pc": {
+    "videoUrl": "/assets/videos/products/scuf-instinct-pro-xbox-pc.mp4",
+    "sourceTitle": "SCUF Instinct Pro \u2013 Xbox & PC Controller \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "xbox-elite-series-2-component-pack": {
+    "videoUrl": "/assets/videos/products/xbox-elite-series-2-component-pack.mp4",
+    "sourceTitle": "Xbox Elite Series 2 \u2013 Complete Component Pack \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "razer-viper-v3-pro-wireless": {
+    "videoUrl": "/assets/videos/products/razer-viper-v3-pro-wireless.mp4",
+    "sourceTitle": "Razer Viper V3 Pro Wireless Gaming Mouse \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "dualsense-edge-wireless-controller-white": {
+    "videoUrl": "/assets/videos/products/dualsense-edge-wireless-controller-white.mp4",
+    "sourceTitle": "DualSense Edge Wireless Controller \u2013 Standard White \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "autonomous-ergochair-pro-mesh": {
+    "videoUrl": "/assets/videos/products/autonomous-ergochair-pro-mesh.mp4",
+    "sourceTitle": "Autonomous ErgoChair Pro \u2013 Mesh Office/Gaming Chair \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "secretlab-magnus-pro-standing-desk": {
+    "videoUrl": "/assets/videos/products/secretlab-magnus-pro-standing-desk.mp4",
+    "sourceTitle": "Secretlab MAGNUS Pro Electric Standing Desk \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "flexispot-e7-pro-motorized-standing-desk": {
+    "videoUrl": "/assets/videos/products/flexispot-e7-pro-motorized-standing-desk.mp4",
+    "sourceTitle": "FlexiSpot E7 Pro Motorized Standing Desk \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "meta-quest-3s-128gb": {
+    "videoUrl": "/assets/videos/products/meta-quest-3s-128gb.mp4",
+    "sourceTitle": "Meta Quest 3S \u2013 128 GB \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "arozzi-arena-xl-gaming-desk": {
+    "videoUrl": "/assets/videos/products/arozzi-arena-xl-gaming-desk.mp4",
+    "sourceTitle": "Arozzi Arena Desk Features",
+    "sourceUrl": "https://www.youtube.com/watch?v=Me9PuMqFQMs"
+  },
+  "elgato-stream-deck-xl": {
+    "videoUrl": "/assets/videos/products/elgato-stream-deck-xl.mp4",
+    "sourceTitle": "Introducing Stream Deck XL",
+    "sourceUrl": "https://www.youtube.com/watch?v=SmNpY0D6n44"
+  },
+  "meta-quest-3-512gb": {
+    "videoUrl": "/assets/videos/products/meta-quest-3-512gb.mp4",
+    "sourceTitle": "Meta Quest 3 \u2013 512 GB \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "vault-pro-monolith-controller-kit": {
+    "videoUrl": "/assets/videos/products/vault-pro-monolith-controller-kit.mp4",
+    "sourceTitle": "Vault Pro Monolith Controller & Hardware Kit \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "elgato-game-capture-4k-x": {
+    "videoUrl": "/assets/videos/products/elgato-game-capture-4k-x.mp4",
+    "sourceTitle": "Elgato Game Capture 4K X \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "logitech-streamcam-plus": {
+    "videoUrl": "/assets/videos/products/logitech-streamcam-plus.mp4",
+    "sourceTitle": "Logitech StreamCam Plus \u2013 1080p60 USB-C Webcam \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ps5-pro-complete-setup-disc-stand": {
+    "videoUrl": "/assets/videos/products/ps5-pro-complete-setup-disc-stand.mp4",
+    "sourceTitle": "PlayStation 5 Pro Console - Reveal Trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=6HaRMiTfvks"
+  },
+  "gaming-pc-custom-liquid-cooled-boutique": {
+    "videoUrl": "/assets/videos/products/gaming-pc-custom-liquid-cooled-boutique.mp4",
+    "sourceTitle": "Custom Liquid-Cooled / Boutique PC (Corsair One / Origin / Falcon NW) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nintendo-switch-2-launch-mario-kart-bundle": {
+    "videoUrl": "/assets/videos/products/nintendo-switch-2-launch-mario-kart-bundle.mp4",
+    "sourceTitle": "Nintendo Switch 2 \u2013 First-look trailer",
+    "sourceUrl": "https://www.youtube.com/watch?v=itpcsQQvgAQ"
+  },
+  "steam-deck-oled-512gb": {
+    "videoUrl": "/assets/videos/products/steam-deck-oled-512gb.mp4",
+    "sourceTitle": "Introducing Steam Deck OLED - Now Available",
+    "sourceUrl": "https://www.youtube.com/watch?v=_vTsZMvjJ-A"
+  },
+  "gaming-monitor-1440p-qhd-ips": {
+    "videoUrl": "/assets/videos/products/gaming-monitor-1440p-qhd-ips.mp4",
+    "sourceTitle": "1440p (QHD) Standard Gaming Monitor (165Hz\u2013240Hz IPS) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "4k-qd-oled-240hz-gaming-monitor": {
+    "videoUrl": "/assets/videos/products/4k-qd-oled-240hz-gaming-monitor.mp4",
+    "sourceTitle": "27\" / 32\" 4K QD-OLED Monitor (240Hz \u2014 Alienware AW3225QF / ROG Swift) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gpu-enthusiast-flagship-rtx-5090": {
+    "videoUrl": "/assets/videos/products/gpu-enthusiast-flagship-rtx-5090.mp4",
+    "sourceTitle": "Enthusiast / Flagship Graphics Card (NVIDIA GeForce RTX 4090 / RTX 5090) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ssd-xbox-proprietary-expansion-card": {
+    "videoUrl": "/assets/videos/products/ssd-xbox-proprietary-expansion-card.mp4",
+    "sourceTitle": "Xbox Proprietary Expansion Card (512GB\u20132TB \u2014 Seagate / WD_Black C50) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "gta-online-empire-starter-setup": {
+    "videoUrl": "/assets/videos/products/gta-online-empire-starter-setup.mp4",
+    "sourceTitle": "GTA Online: Empire Starter Setup (Kosatka + Agency + Nightclub Bundle) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-22500-robux-pack": {
+    "videoUrl": "/assets/videos/products/roblox-22500-robux-pack.mp4",
+    "sourceTitle": "Roblox: 24,000 Robux Pack (22,500 + 1,500 bonus) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-limited-valkyrie-helm": {
+    "videoUrl": "/assets/videos/products/roblox-limited-valkyrie-helm.mp4",
+    "sourceTitle": "Roblox Limited: Valkyrie Helm \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "ssd-external-portable-t7-shield": {
+    "videoUrl": "/assets/videos/products/ssd-external-portable-t7-shield.mp4",
+    "sourceTitle": "External Portable Gaming SSD (1TB\u20134TB USB-C \u2014 Samsung T7 Shield / WD_Black P40) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-limited-dominus-frigidus": {
+    "videoUrl": "/assets/videos/products/roblox-limited-dominus-frigidus.mp4",
+    "sourceTitle": "Roblox Limited: Dominus Frigidus \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-premium-game-accounts": {
+    "videoUrl": "/assets/videos/products/roblox-premium-game-accounts.mp4",
+    "sourceTitle": "Roblox premium game accounts \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "cs2-inventory-collections": {
+    "videoUrl": "/assets/videos/products/cs2-inventory-collections.mp4",
+    "sourceTitle": "CS2 inventory collections \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-limited-sparkle-time-fedora": {
+    "videoUrl": "/assets/videos/products/roblox-limited-sparkle-time-fedora.mp4",
+    "sourceTitle": "Roblox Limited: Sparkle Time Fedora \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "world-of-warcraft-expansion-collections": {
+    "videoUrl": "/assets/videos/products/world-of-warcraft-expansion-collections.mp4",
+    "sourceTitle": "Expansion collections \u2014 World of Warcraft \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-rare-item-collections": {
+    "videoUrl": "/assets/videos/products/roblox-rare-item-collections.mp4",
+    "sourceTitle": "Roblox rare item collections \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "unity-low-poly-ultimate-pack": {
+    "videoUrl": "/assets/videos/products/unity-low-poly-ultimate-pack.mp4",
+    "sourceTitle": "Low Poly Ultimate Pack - Animations",
+    "sourceUrl": "https://www.youtube.com/watch?v=Ww2EdzqxKYs"
+  },
+  "cs2-rare-knife-skins": {
+    "videoUrl": "/assets/videos/products/cs2-rare-knife-skins.mp4",
+    "sourceTitle": "Rare CS2 knife skins \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "custom-gta-rp-framework-development": {
+    "videoUrl": "/assets/videos/products/custom-gta-rp-framework-development.mp4",
+    "sourceTitle": "Custom GTA RP framework development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "open-world-environment-assets": {
+    "videoUrl": "/assets/videos/products/open-world-environment-assets.mp4",
+    "sourceTitle": "Target | Airplane Race Creator | Trailer | Unity 3D Asset",
+    "sourceUrl": "https://www.youtube.com/watch?v=y93VsN_aj7Q"
+  },
+  "fivem-premium-server-setup": {
+    "videoUrl": "/assets/videos/products/fivem-premium-server-setup.mp4",
+    "sourceTitle": "FiveM premium server setup \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "procedural-world-generation-tools": {
+    "videoUrl": "/assets/videos/products/procedural-world-generation-tools.mp4",
+    "sourceTitle": "Procedural world-generation tools \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "roblox-multiplayer-game-development": {
+    "videoUrl": "/assets/videos/products/roblox-multiplayer-game-development.mp4",
+    "sourceTitle": "Roblox multiplayer game development \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "game-trailer-production": {
+    "videoUrl": "/assets/videos/products/game-trailer-production.mp4",
+    "sourceTitle": "Game trailer production \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "3d-character-animation-commissions": {
+    "videoUrl": "/assets/videos/products/3d-character-animation-commissions.mp4",
+    "sourceTitle": "3D character animation commissions \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "black-myth-wukong-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/black-myth-wukong-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Black Myth: Wukong \u2014 Digital Deluxe Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://store.steampowered.com/app/2358720/"
+  },
+  "doom-the-dark-ages-premium-ps5-pc": {
+    "videoUrl": "/assets/videos/products/doom-the-dark-ages-premium-ps5-pc.mp4",
+    "sourceTitle": "DOOM: The Dark Ages \u2014 Premium Digital Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://store.steampowered.com/app/3017860/"
+  },
+  "final-fantasy-vii-rebirth-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/final-fantasy-vii-rebirth-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Final Fantasy VII Rebirth \u2014 Digital Deluxe Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://store.steampowered.com/app/2909400/"
+  },
+  "helldivers-2-super-citizen-ps5-pc": {
+    "videoUrl": "/assets/videos/products/helldivers-2-super-citizen-ps5-pc.mp4",
+    "sourceTitle": "Helldivers 2 \u2014 Super Citizen Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://store.steampowered.com/app/553850/"
+  },
+  "death-stranding-2-on-the-beach-deluxe-ps5": {
+    "videoUrl": "/assets/videos/products/death-stranding-2-on-the-beach-deluxe-ps5.mp4",
+    "sourceTitle": "Death Stranding 2: On The Beach \u2014 Digital Deluxe Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://www.playstation.com/"
+  },
+  "metal-gear-solid-delta-snake-eater-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/metal-gear-solid-delta-snake-eater-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Metal Gear Solid Delta: Snake Eater \u2014 Digital Deluxe Edition \u2014 METAL GEAR SOLID \u0394: SNAKE EATER - FOX HUNT Trailer (ESRB)",
+    "sourceUrl": "https://store.steampowered.com/app/2417610/"
+  },
+  "kingdom-come-deliverance-2-gold-ps5-pc": {
+    "videoUrl": "/assets/videos/products/kingdom-come-deliverance-2-gold-ps5-pc.mp4",
+    "sourceTitle": "Kingdom Come: Deliverance II \u2014 Gold Edition \u2014 Kingdom Come: Deliverance II - Royal Edition Launch Trailer ESRB",
+    "sourceUrl": "https://store.steampowered.com/app/1771300/"
+  },
+  "clair-obscur-expedition-33-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/clair-obscur-expedition-33-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Clair Obscur: Expedition 33 \u2014 Digital Deluxe Edition \u2014 Launch Trailer",
+    "sourceUrl": "https://store.steampowered.com/app/1903340/"
+  },
+  "monster-hunter-wilds-premium-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/monster-hunter-wilds-premium-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Monster Hunter Wilds \u2014 Premium Deluxe Edition \u2014 08_MHWilds_TU4.5_Multi_EN-US_ESRB_1080p",
+    "sourceUrl": "https://store.steampowered.com/app/2246340/"
+  },
+  "silent-hill-f-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/silent-hill-f-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Silent Hill f \u2014 Digital Deluxe Edition \u2014 SILENT HILL f_Accolade Trailer (ESRB)",
+    "sourceUrl": "https://store.steampowered.com/app/2947440/"
+  },
+  "borderlands-4-super-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/borderlands-4-super-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Borderlands 4 \u2014 Super Deluxe Edition \u2014 Release Date (Launch) - EN - ESRB",
+    "sourceUrl": "https://store.steampowered.com/app/1285190/"
+  },
+  "tekken-8-ultimate-ps5-pc": {
+    "videoUrl": "/assets/videos/products/tekken-8-ultimate-ps5-pc.mp4",
+    "sourceTitle": "Tekken 8 \u2014 Ultimate Digital Edition \u2014 TEKKEN 8 - Accolades Trailer",
+    "sourceUrl": "https://store.steampowered.com/app/1778820/"
+  },
+  "gran-turismo-7-anniversary-ps5": {
+    "videoUrl": "/assets/videos/products/gran-turismo-7-anniversary-ps5.mp4",
+    "sourceTitle": "Gran Turismo 7 \u2014 25th Anniversary Digital Edition \u2014 Official Gameplay Clip",
+    "sourceUrl": "https://www.playstation.com/"
+  },
+  "stellar-blade-complete-ps5-pc": {
+    "videoUrl": "/assets/videos/products/stellar-blade-complete-ps5-pc.mp4",
+    "sourceTitle": "Stellar Blade \u2014 Complete Digital Edition \u2014 Full Launch trailer",
+    "sourceUrl": "https://store.steampowered.com/app/3489700/"
+  },
+  "warhammer-40k-space-marine-2-ultra-ps5-pc": {
+    "videoUrl": "/assets/videos/products/warhammer-40k-space-marine-2-ultra-ps5-pc.mp4",
+    "sourceTitle": "Warhammer 40,000: Space Marine 2 \u2014 Ultra Edition \u2014 Warhammer 40,000: Space Marine 2 - Decimation Update Trailer",
+    "sourceUrl": "https://store.steampowered.com/app/2183900/"
+  },
+  "split-fiction-deluxe-ps5-pc": {
+    "videoUrl": "/assets/videos/products/split-fiction-deluxe-ps5-pc.mp4",
+    "sourceTitle": "Split Fiction \u2014 Digital Deluxe Co-Op Edition \u2014 Split Fiction | Official Accolades Trailer",
+    "sourceUrl": "https://store.steampowered.com/app/2001120/"
+  },
+  "playstation-portal-midnight-black-ps5": {
+    "videoUrl": "/assets/videos/products/playstation-portal-midnight-black-ps5.mp4",
+    "sourceTitle": "PlayStation Portal Remote Player \u2014 Midnight Black \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "asus-rog-ally-x-1tb-handheld": {
+    "videoUrl": "/assets/videos/products/asus-rog-ally-x-1tb-handheld.mp4",
+    "sourceTitle": "ASUS ROG Ally X (1TB, 24GB RAM) Handheld PC \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "razer-kitsune-optical-arcade-controller": {
+    "videoUrl": "/assets/videos/products/razer-kitsune-optical-arcade-controller.mp4",
+    "sourceTitle": "Razer Kitsune All-Button Optical Arcade Controller \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "lenovo-legion-go-s-handheld": {
+    "videoUrl": "/assets/videos/products/lenovo-legion-go-s-handheld.mp4",
+    "sourceTitle": "Lenovo Legion Go S (8-Inch 120Hz Handheld PC) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "sony-inzone-buds-wireless-gaming": {
+    "videoUrl": "/assets/videos/products/sony-inzone-buds-wireless-gaming.mp4",
+    "sourceTitle": "Sony INZONE Buds Wireless Noise-Canceling Gaming Earbuds \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "samsung-odyssey-oled-g9-49-curved": {
+    "videoUrl": "/assets/videos/products/samsung-odyssey-oled-g9-49-curved.mp4",
+    "sourceTitle": "Samsung Odyssey OLED G9 (49-Inch Dual QHD 240Hz Curved) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "asus-rog-swift-pg32ucdm-4k-oled": {
+    "videoUrl": "/assets/videos/products/asus-rog-swift-pg32ucdm-4k-oled.mp4",
+    "sourceTitle": "ASUS ROG Swift OLED PG32UCDM (32-Inch 4K 240Hz QD-OLED) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "razer-huntsman-v3-pro-tkl-keyboard": {
+    "videoUrl": "/assets/videos/products/razer-huntsman-v3-pro-tkl-keyboard.mp4",
+    "sourceTitle": "Razer Huntsman V3 Pro TKL Analog Optical Keyboard \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "asus-rog-harpe-ace-extreme-mouse": {
+    "videoUrl": "/assets/videos/products/asus-rog-harpe-ace-extreme-mouse.mp4",
+    "sourceTitle": "ASUS ROG Harpe Ace Extreme Carbon Fiber Gaming Mouse \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "fanatec-gran-turismo-dd-pro-8nm": {
+    "videoUrl": "/assets/videos/products/fanatec-gran-turismo-dd-pro-8nm.mp4",
+    "sourceTitle": "Fanatec Gran Turismo DD Pro (8Nm Direct Drive Racing Wheel) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "herman-miller-logitech-g-embody-chair": {
+    "videoUrl": "/assets/videos/products/herman-miller-logitech-g-embody-chair.mp4",
+    "sourceTitle": "Herman Miller \u00d7 Logitech G Embody Gaming Chair \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  },
+  "nvidia-geforce-rtx-5080-founders-edition": {
+    "videoUrl": "/assets/videos/products/nvidia-geforce-rtx-5080-founders-edition.mp4",
+    "sourceTitle": "NVIDIA GeForce RTX 5080 Founders Edition (16GB GDDR7) \u2014 GameVault 4K 3D Studio Showcase",
+    "sourceUrl": "https://gamevault.local/studio"
+  }
+}
